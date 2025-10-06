@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Tênis</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-r from-[#000000] to-[#000000] text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-10 py-6">
+    <nav class="space-x-6 text-sm">
+      <a href="#" class="hover:text-gray-200">Home</a>
+      <a href="#" class="hover:text-gray-200">Produtos</a>
+      <a href="#" class="hover:text-gray-200">Lançamentos</a>
+    </nav>
+
+    <div class="flex items-center space-x-4">
+      <button class="hover:text-gray-200">🛒</button>
+      <button class="hover:text-gray-200">🔍</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center justify-between px-10 md:px-20 py-16">
+
+    <!-- Texto -->
+    <div class="md:w-1/2 space-y-6">
+      <h1 class="text-5xl font-light leading-tight">
+        Seu estilo<br>
+        seus tênis<br>
+        <span class="font-semibold">sua vez de brilhar.</span>
+      </h1>
+    <h5>Descubra os tênis que definem seu estilo: dos clássicos aos lançamentos mais exclusivos, tudo para você se destacar.</h5>
+    </div>
+
+    <!-- Imagem -->
+    <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
+      <img src="./images/" alt="Tênis estiloso" class="w-96 drop-shadow-2xl">
+    </div>
+  </section>
+
+ <section>
+    <!-- Container -->
+<div class="max-w-6xl mx-auto px-4 py-8">
+  <h2 class="text-2xl font-bold mb-6 text-white">Nossos Produtos</h2>
+
+  <!-- Grid de 6 cards -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    
+    <!-- Card 1 -->
+    <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img src="./images/tênis roxo.jpg" alt="Tênis" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h2 class="text-xl font-semibold text-gray-800">Nike Air Max DN8 
+Black Fierce Purple-Indigo Burst</h2>
+        <div class="flex items-center justify-between mt-4">
+          <span class="text-lg font-bold text-black">A partir de R$1350,00</span>
+          <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img src="./images/8913efbdbd312096c99e3319127d6f6e.jpg" alt="Tênis Premium" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h2 class="text-xl font-semibold text-gray-800">Air Force 1 '07’ 
+           Triple White</h2>
+        <div class="flex items-center justify-between mt-4">
+          <span class="text-lg font-bold text-black">A partir de R$759,90</span>
+          <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img src="./images/tênis preto.jpg" alt="Tênis Esportivo" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h2 class="text-xl font-semibold text-gray-800">Air Jordan 7 Retro 
+Black/White</h2>
+        <div class="flex items-center justify-between mt-4">
+          <span class="text-lg font-bold text-black">A partir de R$949,99  </span>
+          <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img src="tenis.png" alt="Tênis Casual" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h2 class="text-xl font-semibold text-gray-800">Tênis Casual</h2>
+        <div class="flex items-center justify-between mt-4">
+          <span class="text-lg font-bold text-black">R$ 399,90</span>
+          <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img src="tenis.png" alt="Tênis Running" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h2 class="text-xl font-semibold text-gray-800">Tênis Running</h2>
+        <div class="flex items-center justify-between mt-4">
+          <span class="text-lg font-bold text-black">R$ 699,90</span>
+          <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <img src="tenis.png" alt="Tênis Street" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h2 class="text-xl font-semibold text-gray-800">Tênis Street</h2>
+        <div class="flex items-center justify-between mt-4">
+          <span class="text-lg font-bold text-black">R$ 549,90</span>
+          <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+   
+  <script src="script.js"></script>
+</body>
+</html>
