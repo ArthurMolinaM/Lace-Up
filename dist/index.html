@@ -11,42 +11,35 @@
   <!-- CSS externo -->
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gradient-to-r from-[#000000] to-[#000000] text-white font-sans">
-
-  <!-- Navbar -->
+<body class="min-h-screen text-white font-sans bg-cover bg-center bg-no-repeat bg-fixed"
+  style="background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('./images/tenis.jpg');"
+> 
   <header class="flex justify-between items-center px-10 py-6">
     <nav class="space-x-6 text-sm">
       <a href="#" class="hover:text-gray-200">Home</a>
       <a href="#" class="hover:text-gray-200">Produtos</a>
       <a href="#" class="hover:text-gray-200">Lançamentos</a>
     </nav>
-
     <div class="flex items-center space-x-4">
       <button class="hover:text-gray-200">🛒</button>
       <button class="hover:text-gray-200">🔍</button>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="flex flex-col md:flex-row items-center justify-between px-10 md:px-20 py-16">
-
-    <!-- Texto -->
+  <section class="flex flex-col md:flex-row items-center justify-between px-10 md:px-20 py-16 min-h-screen">
     <div class="md:w-1/2 space-y-6">
-      <h1 class="text-5xl font-light leading-tight">
+      <h1 class="text-5xl md:text-6xl font-light leading-tight">
         Seu estilo<br>
         seus tênis<br>
         <span class="font-semibold">sua vez de brilhar.</span>
       </h1>
-    <h5>Descubra os tênis que definem seu estilo: dos clássicos aos lançamentos mais exclusivos, tudo para você se destacar.</h5>
-    </div>
-
-    <!-- Imagem -->
-    <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
-      <img src="./images/" alt="Tênis estiloso" class="w-96 drop-shadow-2xl">
+      <p class="text-base max-w-md">
+        Descubra os tênis que definem seu estilo: dos clássicos aos lançamentos mais exclusivos, tudo para você se destacar.
+      </p>
     </div>
   </section>
-
- <section>
+  
+  <section class="bg-black"
     <!-- Container -->
 <div class="max-w-6xl mx-auto px-4 py-8">
   <h2 class="text-2xl font-bold mb-6 text-white">Nossos Produtos</h2>
@@ -95,9 +88,9 @@ Black/White</h2>
 
     <!-- Card 4 -->
     <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
-      <img src="tenis.png" alt="Tênis Casual" class="w-full h-64 object-cover">
+      <img src="./images/tenis cpfm.jpg" alt="Tênis Casual" class="w-full h-64 object-cover">
       <div class="p-5">
-        <h2 class="text-xl font-semibold text-gray-800">Tênis Casual</h2>
+        <h2 class="text-xl font-semibold text-gray-800">Nike Air Force 1 Low "Cactus Plant Flea Market - Nike By You - Sunshine" sneakers - Black</h2>
         <div class="flex items-center justify-between mt-4">
           <span class="text-lg font-bold text-black">R$ 399,90</span>
           <button class="px-4 py-2 bg-black text-white text-sm rounded-lg hover:bg-[#8f382d] transition">Comprar</button>
@@ -107,7 +100,7 @@ Black/White</h2>
 
     <!-- Card 5 -->
     <div class="max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
-      <img src="tenis.png" alt="Tênis Running" class="w-full h-64 object-cover">
+      <img src="./images/adi2000.jpg" alt="Tênis Running" class="w-full h-64 object-cover">
       <div class="p-5">
         <h2 class="text-xl font-semibold text-gray-800">Tênis Running</h2>
         <div class="flex items-center justify-between mt-4">
@@ -131,8 +124,10 @@ Black/White</h2>
 
   </div>
 </div>
+
 </section>
-   
+
+   <link rel="stylesheet" href="./css/tcc.css">
   <script src="script.js"></script>
 </body>
 </html>
